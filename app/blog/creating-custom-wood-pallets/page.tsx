@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import BlogArticleShell from "@/components/blog-article-shell";
+import JsonLd from "@/components/seo/json-ld";
 import { createSocialMetadata } from "@/lib/social-metadata";
 
 const description =
@@ -24,9 +25,58 @@ export const metadata: Metadata = {
   }),
 };
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "How much do custom wood pallets cost at Southern Pallet Recycling?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "The cost depends on the size and type of wood used. Southern Pallet Recycling is a direct manufacturer that selects suitable materials for specific loads to help keep prices low. Custom pallets can also save money by preventing product damage during transit.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How long does it take to get a custom order finished?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Most custom pallet orders are built and ready to ship within 24 to 48 hours. Specialized designs may require an additional day, while Southern Pallet Recycling prioritizes keeping warehouse operations moving.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Can I get pallets that are safe for international shipping?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Southern Pallet Recycling provides in-house heat treatment to ensure pallets meet ISPM-15 specifications and receive the appropriate stamp for international shipping.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What is the difference between a stringer and a block pallet?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Stringer pallets use long wooden planks to support the deck, while block pallets use wooden blocks at the corners. Block pallets are generally sturdier and can provide forklift access from four directions.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Do you offer any recycling programs for old pallets?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Southern Pallet Recycling can pick up old and broken pallets and recycle them into new products or mulch. Its commercial buy-back programs can also help reduce the cost of new pallet orders.",
+      },
+    },
+  ],
+};
+
 export default function CreatingCustomWoodPalletsPage() {
   return (
-    <BlogArticleShell
+    <>
+      <JsonLd data={faqSchema} />
+      <BlogArticleShell
       title={title}
       description={description}
       image="/custom-pallet-assembly-handling.png"
@@ -299,5 +349,6 @@ export default function CreatingCustomWoodPalletsPage() {
         buy-back programs.
       </p>
     </BlogArticleShell>
+    </>
   );
 }
