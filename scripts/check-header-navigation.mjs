@@ -7,6 +7,12 @@ const routes = [
   { path: "/pallet-supply/heat-treated-pallets", sectionPrefix: "/#", activeLabel: "Products" },
   { path: "/locations/poplarville-ms", sectionPrefix: "/#", activeLabel: "Poplarville" },
   { path: "/blog/grade-a-vs-grade-b-pallets", sectionPrefix: "/#", activeLabel: "Blog" },
+  {
+    path: "/blog/creating-custom-wood-pallets",
+    sectionPrefix: "/#",
+    homeHref: "/",
+    activeLabel: "Blog",
+  },
   { path: "/", sectionPrefix: "#", homeHref: "#home" },
   {
     path: "/contact",

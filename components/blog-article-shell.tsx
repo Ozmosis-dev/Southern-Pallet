@@ -18,6 +18,7 @@ interface BlogArticleShellProps {
   path: string;
   datePublished: string;
   dateModified: string;
+  showPartnerCta?: boolean;
   children: React.ReactNode;
 }
 
@@ -31,6 +32,7 @@ export default function BlogArticleShell({
   path,
   datePublished,
   dateModified,
+  showPartnerCta = true,
   children,
 }: BlogArticleShellProps) {
   const articleSchema = {
@@ -117,20 +119,22 @@ export default function BlogArticleShell({
 
         <article className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
           <div className="sp-article">{children}</div>
-          <aside className="mt-20 border-y border-[var(--sp-rule)] py-8 sm:flex sm:items-center sm:justify-between sm:gap-8">
-            <div>
-              <p className="sp-eyebrow text-[var(--sp-green-dark)]">Need a pallet partner?</p>
-              <p className="mt-2 text-lg font-semibold text-[var(--sp-forest)]">
-                Tell us what your operation needs.
-              </p>
-            </div>
-            <Link
-              href="/contact"
-              className="mt-5 inline-flex min-h-11 items-center bg-[var(--sp-forest)] px-5 text-xs font-bold uppercase tracking-[0.1em] text-white hover:bg-[var(--sp-green-dark)] sm:mt-0"
-            >
-              Request a quote
-            </Link>
-          </aside>
+          {showPartnerCta ? (
+            <aside className="mt-20 border-y border-[var(--sp-rule)] py-8 sm:flex sm:items-center sm:justify-between sm:gap-8">
+              <div>
+                <p className="sp-eyebrow text-[var(--sp-green-dark)]">Need a pallet partner?</p>
+                <p className="mt-2 text-lg font-semibold text-[var(--sp-forest)]">
+                  Tell us what your operation needs.
+                </p>
+              </div>
+              <Link
+                href="/contact"
+                className="mt-5 inline-flex min-h-11 items-center bg-[var(--sp-forest)] px-5 text-xs font-bold uppercase tracking-[0.1em] text-white hover:bg-[var(--sp-green-dark)] sm:mt-0"
+              >
+                Request a quote
+              </Link>
+            </aside>
+          ) : null}
         </article>
       </main>
       <Footer />

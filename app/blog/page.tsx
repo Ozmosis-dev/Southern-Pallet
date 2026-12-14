@@ -25,6 +25,16 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: "/blog/creating-custom-wood-pallets",
+    title: "The process of creating custom wood pallets",
+    description:
+      "How custom wood pallets are designed, built, heat-treated, and tested to fit your product and shipping needs.",
+    image: "/custom-pallet-assembly-handling.png",
+    alt: "Workers handling a newly built wood pallet beside assembly equipment",
+    readTime: "8 min read",
+    topic: "Custom pallets",
+  },
+  {
     href: "/blog/grade-a-vs-grade-b-pallets",
     title: "Grade A vs Grade B: choose the right recycled pallet",
     description: "Compare repairs, appearance, handling requirements, and delivered cost before you request a pallet quote.",

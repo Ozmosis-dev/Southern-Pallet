@@ -84,6 +84,12 @@ export const SOCIAL_CARDS = {
     image: "/inspected-recycled-wood-pallets.jpg",
     alt: "Guide to reducing wood pallet procurement and handling costs",
   },
+  "custom-wood-pallets": {
+    eyebrow: "CUSTOM PALLET GUIDE",
+    title: "How custom wood pallets are designed and built.",
+    image: "/custom-pallet-assembly-handling.png",
+    alt: "Workers handling a newly built wood pallet beside assembly equipment",
+  },
   "request-received": {
     eyebrow: "REQUEST RECEIVED",
     title: "Your pallet request is with our team.",

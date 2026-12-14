@@ -10,8 +10,9 @@ const routes = [
   { path: "/pallet-supply/heat-treated-pallets", modified: "2026-10-19", changeFrequency: "monthly", priority: 0.8 },
   { path: "/locations/poplarville-ms", modified: "2026-10-19", changeFrequency: "monthly", priority: 0.8 },
   { path: "/blog/grade-a-vs-grade-b-pallets", modified: "2026-10-19", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog/creating-custom-wood-pallets", modified: "2026-12-14", changeFrequency: "monthly", priority: 0.7 },
   { path: "/careers", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/blog", modified: "2026-10-19", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/blog", modified: "2026-12-14", changeFrequency: "monthly", priority: 0.7 },
   {
     path: "/blog/where-to-buy-used-pallets",
     modified: "2026-10-19",

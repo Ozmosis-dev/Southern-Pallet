@@ -11,6 +11,10 @@ const routes = [
   { path: "/pallet-supply/heat-treated-pallets", primaryKeyword: "heat-treated pallets" },
   { path: "/locations/poplarville-ms", primaryKeyword: "wood pallet supply" },
   { path: "/blog/grade-a-vs-grade-b-pallets", primaryKeyword: "grade a vs grade b pallets" },
+  {
+    path: "/blog/creating-custom-wood-pallets",
+    primaryKeyword: "custom wood pallets",
+  },
   { path: "/careers", primaryKeyword: "pallet company careers" },
   { path: "/blog", primaryKeyword: "wood pallet guides" },
   {

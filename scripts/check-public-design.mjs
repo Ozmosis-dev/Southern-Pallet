@@ -10,6 +10,7 @@ const publicRoutes = [
   "/pallet-supply/heat-treated-pallets",
   "/locations/poplarville-ms",
   "/blog/grade-a-vs-grade-b-pallets",
+  "/blog/creating-custom-wood-pallets",
   "/careers",
   "/blog",
   "/blog/where-to-buy-used-pallets",

@@ -30,6 +30,7 @@ const publicPages = [
   "app/blog/pallet-recycling-environmental-benefits/page.tsx",
   "app/blog/cost-effective-pallet-management-strategies/page.tsx",
   "app/blog/grade-a-vs-grade-b-pallets/page.tsx",
+  "app/blog/creating-custom-wood-pallets/page.tsx",
 ];
 
 check("the conversion page is excluded from the public content inventory", () => {
@@ -70,6 +71,7 @@ check("all canonical signals use southernpallet.co", () => {
     "app/blog/where-to-buy-used-pallets/page.tsx",
     "app/blog/pallet-recycling-environmental-benefits/page.tsx",
     "app/blog/cost-effective-pallet-management-strategies/page.tsx",
+    "app/blog/creating-custom-wood-pallets/page.tsx",
     "app/thank-you/page.tsx",
     "public/robots.txt",
     "public/sitemap.xml",
@@ -115,6 +117,7 @@ check("the sitemap contains only indexable public routes", () => {
     '"/pallet-supply"',
     '"/locations/poplarville-ms"',
     '"/blog/grade-a-vs-grade-b-pallets"',
+    '"/blog/creating-custom-wood-pallets"',
     '"/careers"',
     '"/blog"',
     '"/blog/where-to-buy-used-pallets"',

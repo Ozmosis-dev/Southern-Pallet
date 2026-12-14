@@ -40,6 +40,11 @@ const publicRoutes = [
     schemaType: "BlogPosting",
   },
   {
+    path: "/blog/creating-custom-wood-pallets",
+    title: "Custom Wood Pallets: Design and Build | Southern Pallet Recycling",
+    schemaType: "BlogPosting",
+  },
+  {
     path: "/careers",
     title: "Pallet Careers in Poplarville, MS | Southern Pallet Recycling",
   },
